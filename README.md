@@ -5,7 +5,7 @@
 ---
 
 ## 🚀 Live Demo
-You can view the live demo here: [Link to your GitHub Pages]
+You can view the live demo here: [(https://basselmo.github.io/Coursaty---Online-Learning-Platform/)]
 
 ---
 
