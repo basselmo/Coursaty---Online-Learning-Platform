@@ -1,31 +1,26 @@
-Coursaty - Online Learning Platform
-Coursaty is a modern, responsive, and "Pixel Perfect" landing page designed for online education. It features a clean UI, course grids, student testimonials, and a fully functional responsive navigation menu.
+# 🎓 Coursaty - Online Learning Platform
 
-🚀 Live Demo
+**Coursaty** is a modern, high-performance landing page for educational platforms. This project was developed with a "Pixel Perfect" approach, ensuring that every element aligns exactly with professional design standards while maintaining full responsiveness across all devices.
+
+---
+
+## 🚀 Live Demo
 You can view the live demo here: [Link to your GitHub Pages]
 
-✨ Features
-Pixel Perfect Design: High attention to spacing, typography, and alignment.
+---
 
-Fully Responsive: Optimized for Mobile, Tablet, and Desktop screens.
+## ✨ Key Features
+* **Pixel Perfect UI:** Meticulous attention to margins, padding, and typography for a polished look.
+* **Fully Responsive:** Seamlessly transitions between Desktop, Tablet, and Mobile views.
+* **Interactive Navigation:** A custom-built JavaScript mobile drawer menu for enhanced UX.
+* **Modern Layouts:** Utilizes **CSS Grid** for the course catalog and **Flexbox** for alignment.
+* **Engaging Elements:** Includes hover animations, student testimonials, and a search-focused Hero section.
 
-Modern Navigation: Includes a dynamic Hamburger Menu for mobile users.
+---
 
-Interactive UI: Hover effects on course cards and buttons for a better user experience.
+## 🛠️ Tech Stack
+* **HTML5:** Semantic structure for SEO and accessibility.
+* **CSS3:** Custom properties (variables), Flexbox, and Grid.
+* **JavaScript (ES6):** Clean, modular code for DOM manipulation.
+* **FontAwesome:** High-quality vector icons.
 
-Organized Sections: * Hero Section with Search Functionality.
-
-Course Grid with dynamic layouts.
-
-Testimonials & Features sections.
-
-Professional Footer.
-
-🛠️ Tech Stack
-HTML5: Semantic tags for better SEO and accessibility.
-
-CSS3: Flexbox, CSS Grid, and Custom Variables (Root).
-
-JavaScript: DOM manipulation for the mobile menu.
-
-FontAwesome: For professional iconography.
